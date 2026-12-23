@@ -112,7 +112,7 @@ Build produksi menghasilkan berkas statis di folder `dist/` yang siap di-deploy 
 
 ## Live Demo
 
-_(Akan diperbarui setelah deployment Vercel selesai.)_
+https://pengolahan-citra-web-uas.vercel.app/
 
 ## Video Penjelasan
 
