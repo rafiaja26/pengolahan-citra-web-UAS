@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #0F0F11;
+  --bg-panel: #161618;
+  --bg-elevated: #1C1C1F;
+  --border-hairline: #2A2A2E;
+  --text-primary: #ECECEF;
+  --text-secondary: #8E8E93;
+  --text-muted: #5A5A60;
+  --accent-primary: #E05A3A;
+  --channel-r: #E5534B;
+  --channel-g: #57AB5A;
+  --channel-b: #539BF5;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-panel: var(--bg-panel);
+  --color-elevated: var(--bg-elevated);
+  --color-hairline: var(--border-hairline);
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-accent: var(--accent-primary);
+  --color-channel-r: var(--channel-r);
+  --color-channel-g: var(--channel-g);
+  --color-channel-b: var(--channel-b);
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    overflow: hidden;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  .font-mono,
+  code,
+  kbd,
+  samp,
+  pre {
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::selection {
+    background-color: var(--accent-primary);
+    color: var(--bg-canvas);
+  }
+}
+
+.workbench-grid {
+  background-color: var(--bg-canvas);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M 16 0 L 0 0 0 16' fill='none' stroke='%231A1A1E' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 16px 16px;
+}
+
+.scrollbar-technical {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-hairline) transparent;
+}
+
+.scrollbar-technical::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-technical::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-technical::-webkit-scrollbar-thumb {
+  background-color: var(--border-hairline);
+}
+
+.number-field {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.number-field::-webkit-inner-spin-button,
+.number-field::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type='range'] {
+  accent-color: var(--accent-primary);
+}
